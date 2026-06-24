@@ -1,0 +1,209 @@
+---
+import '../styles/global.css';
+
+const brandName = 'แผ่นทองมงคล.com';
+const phone = '099-782-4956';
+const lineUrl = 'https://lin.ee/ywbUDVJ';
+
+const products = [
+  { image: '/images/yantra-01.jpg', title: 'แผ่นยันต์ทองมหามงคล', note: 'ลายไทยและอักขระมงคล' },
+  { image: '/images/yantra-02.jpg', title: 'แผ่นทองอักขระโบราณ', note: 'งานเส้นละเอียดสำหรับพิธี' },
+  { image: '/images/yantra-03.jpg', title: 'แผ่นทองเมตตามหานิยม', note: 'สั่งทำข้อความและขนาดได้' },
+  { image: '/images/yantra-04.jpg', title: 'แผ่นทองพระเกจิ', note: 'จัดองค์ประกอบจากภาพต้นแบบ' },
+  { image: '/images/yantra-05.jpg', title: 'แผ่นทองอักษรจีนมงคล', note: 'เหมาะสำหรับศาลเจ้าและร้านค้า' },
+  { image: '/images/yantra-06.jpg', title: 'แผ่นทองเจ้าแม่ทับทิม', note: 'งานเทพเจ้าจีนตามแบบ' },
+  { image: '/images/yantra-07.jpg', title: 'แผ่นทองศาลเจ้าประจำถิ่น', note: 'ปรับชื่อสถานที่และรายละเอียด' },
+  { image: '/images/yantra-08.jpg', title: 'แผ่นทองเทพเจ้าจีน', note: 'ผลิตตามขนาดและจำนวนที่ต้องการ' },
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: brandName,
+  description: 'รับผลิตและออกแบบแผ่นทองมงคล แผ่นยันต์ทอง แผ่นทองศาลเจ้า และงานแผ่นทองสั่งทำ',
+  telephone: '+66-99-782-4956',
+  areaServed: 'TH',
+  url: 'https://แผ่นทองมงคล.com',
+  image: 'https://แผ่นทองมงคล.com/images/hero-collection.webp',
+  priceRange: '$$',
+};
+---
+
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{brandName} | รับผลิตแผ่นทองมงคล แผ่นยันต์ทอง และงานสั่งทำ</title>
+    <meta name="description" content="แผ่นทองมงคล.com รับผลิตแผ่นทองมงคล แผ่นยันต์ทอง แผ่นทองศาลเจ้า และงานออกแบบตามสั่ง งานประณีต จัดส่งทั่วไทย โทร 099-782-4956" />
+    <meta name="keywords" content="แผ่นทองมงคล.com, แผ่นทองมงคล, แผ่นยันต์ทอง, แผ่นทองศาลเจ้า, รับผลิตแผ่นทอง, งานสั่งทำแผ่นทอง" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="th_TH" />
+    <meta property="og:title" content={`${brandName} | รับผลิตแผ่นทองและงานสั่งทำ`} />
+    <meta property="og:description" content="ผลิตแผ่นทองมงคล แผ่นยันต์ทอง แผ่นทองศาลเจ้า และงานตามแบบ พร้อมให้คำปรึกษาก่อนสั่งผลิต" />
+    <meta property="og:image" content="/images/hero-collection.webp" />
+    <meta name="theme-color" content="#f7f1e6" />
+    <link rel="canonical" href="https://แผ่นทองมงคล.com/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label={`กลับไปหน้าแรก ${brandName}`}>
+        <span class="brand-mark">มงคล</span>
+        <span><strong>{brandName}</strong><small>งานแผ่นทองสั่งทำ</small></span>
+      </a>
+      <nav aria-label="เมนูหลัก">
+        <a href="#products">ตัวอย่างงาน</a>
+        <a href="#quality">รายละเอียด</a>
+        <a href="#process">ขั้นตอน</a>
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+      <a class="phone-link" href="tel:0997824956">{phone}</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img class="hero-bg" src="/images/hero-collection.webp" alt="ตัวอย่างผลงานแผ่นทองมงคล" width="1400" height="1280" fetchpriority="high" />
+        <div class="hero-shade"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">ผลิตตามแบบ • ลายคมชัด • จัดส่งทั่วไทย</p>
+          <h1>{brandName}</h1>
+          <p class="hero-lead">รับผลิตแผ่นทองมงคล แผ่นยันต์ทอง แผ่นทองศาลเจ้า และงานของที่ระลึกมงคล สำหรับวัด ศาลเจ้า มูลนิธิ องค์กร และร้านค้า</p>
+          <div class="hero-actions">
+            <a class="button primary" href={lineUrl} target="_blank" rel="noopener noreferrer">ขอใบเสนอราคาทาง LINE</a>
+            <a class="button secondary" href="#products">ดูตัวอย่างงาน</a>
+          </div>
+        </div>
+        <div class="hero-badges" aria-label="จุดเด่น">
+          <span><strong>สั่งทำ</strong>ตามรูปแบบที่ต้องการ</span>
+          <span><strong>ตรวจแบบ</strong>ก่อนเริ่มผลิตจริง</span>
+          <span><strong>ส่งทั่วไทย</strong>พร้อมให้คำปรึกษา</span>
+        </div>
+      </section>
+
+      <section class="section intro" id="quality">
+        <div class="section-kicker reveal">รายละเอียดงาน</div>
+        <div class="intro-layout">
+          <div class="section-heading reveal">
+            <h2>ออกแบบให้งานดูสง่า ใช้งานได้จริง และเหมาะกับพิธีสำคัญ</h2>
+          </div>
+          <div class="intro-copy reveal">
+            <p>ทีมงานดูแลตั้งแต่การจัดวางลายเส้น ตัวอักษร ภาพองค์เทพหรือสัญลักษณ์ ไปจนถึงการผลิต เพื่อให้งานแผ่นทองแต่ละชิ้นมีความประณีตและสื่อความหมายตามที่ต้องการ</p>
+            <div class="feature-list">
+              <span>ปรับขนาดและจำนวนได้</span>
+              <span>รองรับงานไทยและงานจีน</span>
+              <span>เหมาะกับงานพิธีและของที่ระลึก</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section products" id="products">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ตัวอย่างผลงาน</p>
+          <h2>เลือกรูปแบบตั้งต้น แล้วปรับรายละเอียดให้ตรงกับงานของคุณ</h2>
+        </div>
+        <div class="product-grid">
+          {products.map((product, index) => <article class="product-card reveal">
+            <button class="product-image" type="button" data-image={product.image} data-title={product.title} aria-label={`ขยายภาพ ${product.title}`}>
+              <img src={product.image} alt={`ตัวอย่าง${product.title}`} width="1536" height="1536" loading={index < 2 ? 'eager' : 'lazy'} />
+            </button>
+            <div class="product-info">
+              <span>{String(index + 1).padStart(2, '0')}</span>
+              <div>
+                <h3>{product.title}</h3>
+                <p>{product.note}</p>
+              </div>
+            </div>
+          </article>)}
+        </div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="process-copy reveal">
+          <p class="eyebrow">ขั้นตอนการสั่งผลิต</p>
+          <h2>คุยแบบ ยืนยันงาน แล้วรอรับชิ้นงานได้เลย</h2>
+          <ol>
+            <li><span>01</span><div><h3>ส่งรายละเอียด</h3><p>แจ้งรูปแบบ ขนาด จำนวน ภาพต้นแบบ หรือข้อความที่ต้องการใส่ในแผ่นทอง</p></div></li>
+            <li><span>02</span><div><h3>ประเมินและทำแบบ</h3><p>ทีมงานแนะนำแนวทาง ประเมินราคา และจัดทำแบบให้ตรวจสอบก่อนผลิต</p></div></li>
+            <li><span>03</span><div><h3>ผลิตและจัดส่ง</h3><p>ผลิตตามแบบที่ยืนยัน ตรวจความเรียบร้อย แล้วจัดส่งถึงปลายทางทั่วไทย</p></div></li>
+          </ol>
+        </div>
+        <div class="process-visual reveal">
+          <img src="/images/process-ad.webp" alt="ขั้นตอนการสั่งผลิตแผ่นทองมงคล" width="1200" height="900" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">ติดต่อทีมงาน</p>
+          <h2>ขอคำปรึกษาหรือใบเสนอราคา</h2>
+          <p>ส่งรายละเอียดเบื้องต้นมาได้เลย ทีมงานจะช่วยแนะนำรูปแบบ ขนาด จำนวน และขั้นตอนที่เหมาะกับงานของคุณ</p>
+          <a class="contact-number" href="tel:0997824956"><small>โทรสอบถาม</small>{phone}</a>
+          <p class="notice">หมายเหตุ: ความเชื่อเป็นเรื่องเฉพาะบุคคล ผลิตภัณฑ์เป็นงานศิลป์และของที่ระลึกมงคล ไม่มีการรับรองผลด้านโชคลาภ</p>
+        </div>
+        <form class="quote-form reveal" id="quote-form">
+          <label>ชื่อผู้ติดต่อ<input name="name" autocomplete="name" required placeholder="ชื่อของคุณ" /></label>
+          <label>เบอร์โทรศัพท์<input name="phone" type="tel" autocomplete="tel" required placeholder="เช่น 099-782-4956" /></label>
+          <label>สนใจผลิตแบบใด<select name="interest"><option>แผ่นทองมงคล</option><option>แผ่นยันต์ทอง</option><option>แผ่นทองศาลเจ้า</option><option>งานออกแบบเฉพาะ</option><option>อื่น ๆ</option></select></label>
+          <label>รายละเอียดเพิ่มเติม<textarea name="details" rows="4" placeholder="ระบุขนาด จำนวน หรือรายละเอียดที่ต้องการแจ้ง"></textarea></label>
+          <button class="button primary" type="submit">ส่งข้อมูลให้ทีมงาน</button>
+          <a class="button secondary line-quote" href={lineUrl} target="_blank" rel="noopener noreferrer">ติดต่อทาง LINE</a>
+          <p class="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="brand"><span class="brand-mark">มงคล</span><span><strong>{brandName}</strong><small>งานแผ่นทองสั่งทำ</small></span></div>
+      <p>แผ่นทองมงคล • แผ่นยันต์ทอง • แผ่นทองศาลเจ้า • งานผลิตตามสั่ง</p>
+      <a href="tel:0997824956">{phone}</a>
+      <small>© {new Date().getFullYear()} {brandName} สงวนลิขสิทธิ์</small>
+    </footer>
+
+    <a class="floating-call" href="tel:0997824956" aria-label={`โทรหา ${brandName}`}><span>โทรเลย</span>{phone}</a>
+    <dialog id="gallery-dialog"><button class="close-dialog" aria-label="ปิดภาพ">×</button><img src="" alt="" /><h3></h3></dialog>
+
+    <script>
+      const form = document.querySelector('#quote-form');
+      form?.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const button = form.querySelector('button[type="submit"]');
+        const status = form.querySelector('.form-status');
+        const data = Object.fromEntries(new FormData(form));
+        button.disabled = true;
+        status.textContent = 'กำลังส่งข้อมูล...';
+        try {
+          const response = await fetch('/api/quote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+          const result = await response.json();
+          status.textContent = result.message;
+          status.className = `form-status ${response.ok ? 'success' : 'error'}`;
+          if (response.ok) form.reset();
+        } catch {
+          status.textContent = 'ส่งข้อมูลไม่สำเร็จ กรุณาโทร 099-782-4956';
+          status.className = 'form-status error';
+        } finally {
+          button.disabled = false;
+        }
+      });
+
+      const dialog = document.querySelector('#gallery-dialog');
+      document.querySelectorAll('.product-image').forEach((button) => button.addEventListener('click', () => {
+        const image = dialog.querySelector('img');
+        image.src = button.dataset.image;
+        image.alt = button.dataset.title;
+        dialog.querySelector('h3').textContent = button.dataset.title;
+        dialog.showModal();
+      }));
+      dialog.querySelector('.close-dialog').addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+
+      const observer = new IntersectionObserver((entries) => entries.forEach((entry) => entry.isIntersecting && entry.target.classList.add('visible')), { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
+    </script>
+  </body>
+</html>

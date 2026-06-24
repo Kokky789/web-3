@@ -1,0 +1,111 @@
+:root{
+  --paper:#f7f1e6;
+  --paper-deep:#ebe0ce;
+  --ink:#1d1712;
+  --muted:#766c61;
+  --red:#8e1f18;
+  --red-dark:#5e1612;
+  --jade:#173f35;
+  --jade-soft:#dce8df;
+  --gold:#c29328;
+  --line:rgba(29,23,18,.14);
+  --white:#fffaf1;
+  font-family:'Noto Sans Thai',sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  font-synthesis:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,var(--paper),#fffaf1 42%,#f3eadc);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit}
+.site-header{position:fixed;top:0;left:0;right:0;z-index:30;height:76px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;background:rgba(255,250,241,.9);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{width:48px;height:48px;display:grid;place-items:center;background:var(--red);color:#ffe9a6;border:1px solid #d2a13c;font-family:'Chakra Petch','Noto Sans Thai';font-size:11px;font-weight:700}
+.brand strong,.brand small{display:block}
+.brand strong{font-family:'Chakra Petch','Noto Sans Thai';font-size:20px;color:var(--ink);white-space:nowrap}
+.brand small{font-size:11px;color:var(--muted);margin-top:2px}
+.site-header nav{display:flex;align-items:center;gap:4px;padding:5px;background:#ffffff80;border:1px solid var(--line)}
+.site-header nav a{padding:10px 14px;color:#3b332b;font-size:14px}
+.site-header nav a:hover{background:var(--jade);color:var(--white)}
+.phone-link{padding:12px 16px;background:var(--jade);color:var(--white);font-family:'Chakra Petch';font-weight:700}
+.hero{position:relative;min-height:82svh;padding:130px 6vw 92px;display:grid;align-items:end;overflow:hidden;background:var(--ink)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;filter:saturate(1.05)}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,23,18,.92) 0%,rgba(29,23,18,.65) 38%,rgba(29,23,18,.08) 78%),linear-gradient(0deg,rgba(29,23,18,.76),transparent 35%)}
+.hero-copy{position:relative;z-index:2;max-width:760px;color:var(--white)}
+.eyebrow,.section-kicker{font-family:'Chakra Petch','Noto Sans Thai';letter-spacing:.08em;color:var(--gold);font-weight:700;font-size:13px}
+.hero h1{font-family:'Chakra Petch','Noto Sans Thai';font-size:clamp(54px,8vw,112px);line-height:.98;margin:16px 0 20px;letter-spacing:0;color:#fff6da}
+.hero-lead{max-width:680px;margin:0;color:#f3e7d2;line-height:1.85;font-size:18px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.button{min-height:50px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;cursor:pointer;font-weight:700}
+.primary{background:var(--red);color:var(--white)}
+.primary:hover{background:var(--red-dark)}
+.secondary{background:var(--white);border-color:var(--line);color:var(--ink)}
+.secondary:hover{border-color:var(--gold);color:var(--red)}
+.hero-badges{position:absolute;z-index:2;right:5vw;bottom:24px;display:grid;grid-template-columns:repeat(3,minmax(150px,1fr));max-width:720px;background:rgba(255,250,241,.95);border:1px solid rgba(255,255,255,.5);box-shadow:0 20px 70px rgba(0,0,0,.2)}
+.hero-badges span{padding:18px 20px;border-left:1px solid var(--line);font-size:13px;color:var(--muted)}
+.hero-badges span:first-child{border-left:0}
+.hero-badges strong{display:block;color:var(--red);font-size:18px;font-family:'Chakra Petch','Noto Sans Thai'}
+.section{padding:100px 6vw}
+.intro{background:var(--white);border-bottom:1px solid var(--line)}
+.intro-layout{display:grid;grid-template-columns:1fr 1fr;gap:8vw;margin-top:18px;align-items:start}
+.section h2{font-family:'Chakra Petch','Noto Sans Thai';font-size:clamp(34px,4.6vw,64px);line-height:1.15;margin:0;color:var(--ink)}
+.intro-copy p,.centered>p,.contact-copy>p:not(.eyebrow,.notice){color:var(--muted);line-height:1.9;font-size:16px;margin-top:0}
+.feature-list{display:grid;gap:10px;margin-top:28px}
+.feature-list span{padding:14px 16px;background:var(--jade-soft);border-left:4px solid var(--jade);color:var(--jade);font-weight:700}
+.products{background:#f3eadc}
+.products .section-heading{max-width:860px}
+.products .section-heading h2{max-width:790px}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:42px}
+.product-card{background:var(--white);border:1px solid var(--line);display:grid;grid-template-rows:auto 1fr;transition:transform .25s,box-shadow .25s}
+.product-card:hover{transform:translateY(-4px);box-shadow:0 16px 42px rgba(91,55,22,.12)}
+.product-image{display:block;width:100%;padding:0;border:0;background:#efe4d2;cursor:pointer;aspect-ratio:1;overflow:hidden}
+.product-image img{width:100%;height:100%;object-fit:contain;padding:10px;transition:transform .35s}
+.product-card:hover .product-image img{transform:scale(1.03)}
+.product-info{padding:18px;display:grid;grid-template-columns:auto 1fr;gap:14px;border-top:1px solid var(--line)}
+.product-info>span{font-family:'Chakra Petch';font-weight:700;color:var(--gold)}
+.product-info h3{margin:0;font-size:17px;line-height:1.35;color:var(--ink)}
+.product-info p{margin:7px 0 0;color:var(--muted);font-size:13px;line-height:1.55}
+.process{display:grid;grid-template-columns:.92fr 1.08fr;gap:7vw;align-items:center;background:var(--jade);color:var(--white)}
+.process h2{color:#fff6da}
+.process ol{padding:0;margin:36px 0 0;list-style:none;display:grid;gap:14px}
+.process li{display:grid;grid-template-columns:54px 1fr;gap:18px;padding:18px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
+.process li>span{font-family:'Chakra Petch';color:#f1c760;font-weight:700}
+.process h3{margin:0 0 6px;color:#fff}
+.process li p{margin:0;color:#d7e1dc;line-height:1.75;font-size:14px}
+.process-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;border:8px solid #fff6da;box-shadow:18px 18px 0 rgba(194,147,40,.55)}
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:7vw;background:var(--white)}
+.contact-number{display:block;margin:28px 0;font-family:'Chakra Petch';font-size:clamp(34px,4.6vw,60px);font-weight:700;color:var(--red)}
+.contact-number small{display:block;font-family:'Noto Sans Thai';font-size:12px;color:var(--muted);font-weight:600}
+.notice{font-size:12px!important;color:#8a7e72!important;border-left:4px solid var(--gold);padding-left:14px}
+.quote-form{padding:30px;background:#f4ecdd;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.quote-form label{display:grid;gap:8px;color:#3c332b;font-weight:700;font-size:13px}
+.quote-form label:nth-child(4),.quote-form .button,.form-status{grid-column:1/-1}
+.quote-form input,.quote-form select,.quote-form textarea{width:100%;background:var(--white);border:1px solid #d6c9b6;color:var(--ink);padding:14px;outline:none}
+.quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(142,31,24,.12)}
+.quote-form textarea{resize:vertical}
+.quote-form .button{border:0}
+.quote-form .line-quote{border:1px solid var(--line)}
+.quote-form .button:disabled{opacity:.55}
+.form-status{min-height:24px;margin:0;font-size:13px}
+.form-status.success{color:var(--jade)}
+.form-status.error{color:var(--red)}
+footer{padding:54px 6vw 90px;background:var(--ink);color:#d8cdbc;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
+footer .brand strong{color:#fff6da}
+footer p{grid-column:1/-1;font-size:13px;margin:0}
+footer>a{font-family:'Chakra Petch';font-size:24px;color:#ffe08a}
+footer>small{grid-column:1/-1;color:#a99d90}
+.floating-call{display:none}
+dialog{border:1px solid var(--gold);padding:12px;background:var(--white);color:var(--ink);width:min(1040px,94vw);max-height:94vh;box-shadow:0 30px 100px #0008}
+dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}
+dialog img{width:100%;height:min(80vh,900px);object-fit:contain;background:#f0e5d2}
+dialog h3{margin:12px 6px 2px}
+.close-dialog{position:absolute;right:18px;top:18px;z-index:2;width:42px;height:42px;border:1px solid var(--line);background:var(--red);color:white;font-size:24px;cursor:pointer}
+.reveal{opacity:0;transform:translateY(20px);transition:.65s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:1180px){.product-grid{grid-template-columns:repeat(2,1fr)}.hero-badges{left:6vw;right:6vw;grid-template-columns:repeat(3,1fr)}}
+@media(max-width:980px){.site-header nav{display:none}.hero{min-height:780px}.hero-bg{object-position:66% 50%}.hero-badges{grid-template-columns:1fr;max-width:360px}.hero-badges span{border-left:0;border-top:1px solid var(--line)}.hero-badges span:first-child{border-top:0}.intro-layout,.process,.contact{grid-template-columns:1fr}.process-visual{max-width:680px}}
+@media(max-width:640px){.site-header{height:70px;padding:0 18px}.brand-mark{width:40px;height:40px;font-size:9px}.brand strong{font-size:16px}.brand small{display:none}.phone-link{font-size:12px;padding:10px}.hero{min-height:760px;padding:112px 20px 240px}.hero h1{font-size:48px;line-height:1.05}.hero-lead{font-size:15px}.hero-actions{display:grid}.hero-badges{left:20px;right:20px;bottom:22px}.section{padding:76px 20px}.section h2{font-size:36px}.product-grid{grid-template-columns:1fr;gap:16px}.process li{grid-template-columns:42px 1fr;padding:16px}.process-visual img{border-width:5px;box-shadow:10px 10px 0 rgba(194,147,40,.55)}.quote-form{grid-template-columns:1fr;padding:22px}.quote-form label{grid-column:1/-1}footer{grid-template-columns:1fr;padding:44px 20px 104px}.floating-call{display:flex;position:fixed;z-index:40;bottom:12px;left:12px;right:12px;align-items:center;justify-content:space-between;padding:14px 18px;background:var(--red);color:#fff;font-family:'Chakra Petch';font-weight:700;box-shadow:0 12px 34px rgba(0,0,0,.24)}.floating-call span{font-family:'Noto Sans Thai';font-size:12px}dialog{padding:8px}dialog img{height:76vh}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
